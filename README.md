@@ -53,15 +53,6 @@ Soy un estudiante de programación apasionado por el desarrollo web. Comencé a 
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [![Pokedex](https://github-readme-stats.vercel.app/api/pin/?username=lucas29951&repo=poke-api&theme=tokyonight)](https://github.com/lucas29951/poke-api) | [![Proyecto CAC Front](https://github-readme-stats.vercel.app/api/pin/?username=lucas29951&repo=proyecto-cac-front&theme=tokyonight)](https://github.com/lucas29951/proyecto-cac-front) |
 
-
-### 📊 Estadísticas de GitHub
-![Estadísticas de GitHub](https://github-readme-stats-sigma-five.vercel.app/api?username=lucas29951&show_icons=true&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
-
-![Lenguajes más usados](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lucas29951&layout=compact&theme=tokyonight&hide_border=false)
-
-### 🏆 GitHub Trophies
-[![Trophies](https://github-profile-trophy.vercel.app/?username=lucas29951&theme=darkhub&no-frame=false&no-bg=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
-
 ### 🤝 Redes Sociales y Contacto
 [![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasgrodriguez)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucas29951)
